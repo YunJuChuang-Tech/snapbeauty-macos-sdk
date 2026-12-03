@@ -9,8 +9,8 @@ let package = Package(
         .library(name: "SnapBeautyGPUMacOS", targets: ["SnapBeautyGPUMacOS"]),
     ],
     targets: [
-        .binaryTarget(name: "SnapBeautyMacOS", url: "https://github.com/YunJuChuang-Tech/snapbeauty-macos-sdk/releases/download/1.4.1/SnapBeauty-macOS-1.4.1.xcframework.zip", checksum: "fc9178750740b2127408ea6d250ac5d2f65f0c99e9b4e0375692e36f98d537fc"),
-        .binaryTarget(name: "SnapBeautyGPUMacOS", url: "https://github.com/YunJuChuang-Tech/snapbeauty-macos-sdk/releases/download/1.4.1/SnapBeautyGPU-macOS-1.4.1.xcframework.zip", checksum: "74dde93b026dcdebac3e2f7213016e82c7edc0b1798c560aa0dc9f5994f5eebe"),
+        .binaryTarget(name: "SnapBeautyMacOS", url: "https://github.com/YunJuChuang-Tech/snapbeauty-macos-sdk/releases/download/1.4.3/SnapBeauty-macOS-1.4.3.xcframework.zip", checksum: "ec5f7e5409c1e0cfd0bcc6f360472a82732ffc776c0d4e5a3445b086264cd573"),
+        .binaryTarget(name: "SnapBeautyGPUMacOS", url: "https://github.com/YunJuChuang-Tech/snapbeauty-macos-sdk/releases/download/1.4.3/SnapBeautyGPU-macOS-1.4.3.xcframework.zip", checksum: "c33699a43c9beef580aa5d3426c7cd6f77c5a1061e2463028277c026e1ca2427"),
         .target(
             name: "SnapBeautyMacOSResources",
             dependencies: ["SnapBeautyMacOS"],
