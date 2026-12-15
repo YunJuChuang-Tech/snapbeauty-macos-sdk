@@ -1,4 +1,4 @@
-# SnapBeauty macOS SDK 1.4.6
+# SnapBeauty macOS SDK 1.4.7
 
 Requires macOS 12 or later and Apple silicon (arm64).
 
